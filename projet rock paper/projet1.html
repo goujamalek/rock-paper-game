@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>rock paper scissors</title>
+
+    <link rel="stylesheet" href="projet1.css">
+
+    <script src="projet1.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Rock Paper Scissors</h1>
+        <p>Choose your move and challenge the computer!</p>
+    </header>
+
+    <main>
+
+        <section class="scoreboard">
+            <div class="score">
+                <h2>You</h2>
+                <p id="player-score">0</p>
+            </div>
+
+            <div class="score">
+                <h2>Computer</h2>
+                <p id="computer-score">0</p>
+            </div>
+        </section>
+
+        <section class="game">
+
+            <h2>Make your choice!</h2>
+
+            <div class="choices">
+                <button class="choice" data-choice="rock" type="button">
+                    Rock
+                </button>
+
+                <button class="choice" data-choice="paper" type="button">
+                    Paper
+                </button>
+
+                <button class="choice" data-choice="scissors" type="button">
+                    Scissors
+                </button>
+            </div>
+
+            <div class="results">
+                <p id="player-choice">Your choice: -</p>
+                <p id="computer-choice">Computer's choice: -</p>
+
+                <h2 id="result">Let's play!</h2>
+            </div>
+
+            <button id="reset-button" type="button">
+                Play Again
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>game Created by malek gouja</p>
+    </footer>
+
+</body>
+</html>
