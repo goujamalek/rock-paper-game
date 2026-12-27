@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>gouja Restaurant</title>
+
+    <link rel="stylesheet" href="menu.css">
+    <script src="menu.js" defer></script>
+</head>
+
+<body>
+
+    
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">la gouja</h1>
+
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul id="nav-links">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+  
+
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="subtitle">WELCOME TO GOUJA</p>
+
+                <h2>Authentic  Taste</h2>
+
+                <p>
+                    Discover delicious  dishes
+                    prepared with passion and fresh ingredients.
+                </p>
+
+                <a href="#menu" class="main-button">
+                    Explore Our Menu
+                </a>
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section id="menu" class="section">
+
+            <h2>Our Special Menu</h2>
+
+            <p class="section-description">
+                Discover our selection of delicious dishes.
+            </p>
+
+            <div class="menu-container">
+
+                <article class="food-card">
+
+                    <img src="pizza.jpg"
+                         alt="Italian Margherita pizza">
+
+                    <div class="food-info">
+
+                        <h3>Margherita Pizza</h3>
+
+                        <p>
+                            Tomato sauce, mozzarella
+                            and fresh basil.
+                        </p>
+
+                        <span class="price">18 DT</span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="food-card">
+
+                    <img src="pasta.jpg"
+                         alt="Italian creamy pasta">
+
+                    <div class="food-info">
+
+                        <h3>Creamy Pasta</h3>
+
+                        <p>
+                            Creamy sauce, parmesan
+                            and fresh herbs.
+                        </p>
+
+                        <span class="price">22 DT</span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="food-card">
+
+                    <img src="dessert.jpg"
+                         alt="Italian chocolate dessert">
+
+                    <div class="food-info">
+
+                        <h3>Chocolate Dessert</h3>
+
+                        <p>
+                            Delicious chocolate
+                            dessert with cream.
+                        </p>
+
+                        <span class="price">12 DT</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+       
+
+        <section id="about" class="section about">
+
+            <h2>About Our Restaurant</h2>
+
+            <p>
+                La gouja is an imaginary Italian restaurant
+                created for a web development project.
+
+                Our concept is based on authentic Italian cuisine,
+                fresh ingredients and a welcoming atmosphere.
+
+                We believe that every meal should be a special moment.
+            </p>
+
+        </section>
+
+
+       
+
+        <section id="reservation" class="section">
+
+            <h2>Book Your Table</h2>
+
+            <p class="section-description">
+                Reserve your table and enjoy your experience!
+            </p>
+
+            <form id="reservation-form">
+
+                <div class="form-group">
+
+                    <label for="customer-name">Full Name</label>
+
+                    <input type="text"
+                           id="customer-name"
+                           name="name"
+                           placeholder="Enter your name"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customer-email">Email</label>
+
+                    <input type="email"
+                           id="customer-email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="reservation-date">Reservation Date</label>
+
+                    <input type="date"
+                           id="reservation-date"
+                           name="date"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="people">Number of People</label>
+
+                    <input type="number"
+                           id="people"
+                           name="people"
+                           min="1"
+                           max="20"
+                           required>
+
+                </div>
+
+
+                <button type="submit">
+                    Reserve Now
+                </button>
+
+                <p id="reservation-feedback" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+
+    <footer>
+
+        <h3>La gouja</h3>
+
+        <p>Opening Hours: Monday - Sunday, 12:00 - 23:00</p>
+
+        <p>Address: Tunis, Tunisia</p>
+
+        <p>Phone: +216 00 000 000</p>
+
+        <p> 2026 La gouja. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
